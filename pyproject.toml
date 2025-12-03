@@ -1,0 +1,27 @@
+[project]
+name = "robdesign"
+version = "0.1.0"
+description = "Robust surrogate-based airfoil design with conformal calibration."
+authors = [{ name = "Yash Patel" }]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.3.0",
+    "cvxpy>=1.4.0",
+    "matplotlib>=3.7.0",
+]
+
+[project.optional-dependencies]
+robust = ["robbuffet>=0.0.1"]
+dev = ["pytest>=7.4.0"]
+
+[project.urls]
+homepage = "https://example.com"
+
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["robdesign", "robdesign.*"]
